@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evadmathematician-droid.github.io/school-office-sl/sitemap.xml
