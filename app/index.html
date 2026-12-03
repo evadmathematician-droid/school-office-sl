@@ -4,72 +4,47 @@
   <base href="/school-office-sl/app/">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <title>School Office SL – School Management System for Sierra Leone</title>
-  <meta name="description" content="Open the School Office SL web application. Manage Sierra Leone school students, teachers, classes, exam grading, and printable PDF report cards online.">
+  <meta name="description" content="School Office SL — Complete school management system for Sierra Leone schools. Manage students, teachers, classes, exam grading, and PDF report cards.">
   <meta name="keywords" content="school office sl, school office sl app, school management software Sierra Leone, report cards, grading">
-  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0B5ED7">
   <link rel="canonical" href="https://evadmathematician-droid.github.io/school-office-sl/app/">
 
-  <!-- Open Graph / Social Link Preview -->
+  <!-- Open Graph & Twitter Card -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="School Office SL">
   <meta property="og:title" content="School Office SL – School Management System for Sierra Leone">
-  <meta property="og:description" content="Launch the School Office SL Web App to manage students, teachers, classes, grading, and PDF report cards.">
+  <meta property="og:description" content="Complete school management system for Sierra Leone schools: students, teachers, classes, grading, and PDF report cards.">
   <meta property="og:url" content="https://evadmathematician-droid.github.io/school-office-sl/app/">
   <meta property="og:image" content="https://evadmathematician-droid.github.io/school-office-sl/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="School Office SL – School Management System for Sierra Leone">
-  <meta name="twitter:description" content="Launch the School Office SL Web App for Sierra Leone schools.">
+  <meta name="twitter:description" content="Complete school management system for Sierra Leone schools.">
   <meta name="twitter:image" content="https://evadmathematician-droid.github.io/school-office-sl/assets/og-image.png">
 
-  <!-- PWA & Icons -->
+  <!-- iOS & PWA meta tags -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="School Office SL">
-  <link rel="apple-touch-icon" href="../icons/Icon-192.png">
-  <link rel="icon" type="image/png" href="../favicon.png">
-  <link rel="manifest" href="../manifest.json">
-  <link rel="preload" as="image" href="../assets/logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "School Office SL",
-    "applicationCategory": "EducationalApplication",
-    "operatingSystem": "Web, Windows, Android",
-    "url": "https://evadmathematician-droid.github.io/school-office-sl/app/",
-    "image": "https://evadmathematician-droid.github.io/school-office-sl/assets/og-image.png",
-    "logo": "https://evadmathematician-droid.github.io/school-office-sl/icons/Icon-512.png",
-    "downloadUrl": "https://evangelistbangura.itch.io/school-office-sl",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.evangelistglobal.evangelistglobal"
-  }
-  </script>
-
-  <style>#so-loader{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#F8FAFC;color:#0A192F;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;transition:opacity .3s ease}#so-loader.hide{opacity:0;pointer-events:none}#so-loader .card{display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 24px;max-width:340px}#so-loader img{width:104px;height:104px;border-radius:22px;box-shadow:0 8px 24px rgba(10,25,47,.12);background:#fff;padding:8px;margin-bottom:16px}#so-loader h1{margin:0 0 6px;font-size:1.35rem;font-weight:800;letter-spacing:-.01em;color:#0A192F}#so-loader p{margin:0 0 18px;font-size:.9rem;color:#475569}#so-loader .bar{width:200px;height:5px;background:#E2E8F0;border-radius:999px;overflow:hidden}#so-loader .bar span{display:block;width:45%;height:100%;background:linear-gradient(90deg,#0B5ED7,#16A34A);border-radius:999px;animation:soSlide 1.2s ease-in-out infinite}#so-loader .home{margin-top:20px;font-size:.82rem;color:#0B5ED7;text-decoration:none;font-weight:600}@keyframes soSlide{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}</style>
+  <style>#so-loader{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#F8FAFC;color:#0A192F;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;transition:opacity .3s ease}#so-loader.hide{opacity:0;pointer-events:none}#so-loader img{width:104px;height:104px;border-radius:22px;box-shadow:0 8px 24px rgba(10,25,47,.12);background:#fff;padding:8px;margin-bottom:16px}#so-loader h1{margin:0 0 6px;font-size:1.35rem;font-weight:800;color:#0A192F}#so-loader p{margin:0 0 18px;font-size:.9rem;color:#475569}#so-loader .bar{width:200px;height:5px;background:#E2E8F0;border-radius:999px;overflow:hidden}#so-loader .bar span{display:block;width:45%;height:100%;background:linear-gradient(90deg,#0B5ED7,#16A34A);border-radius:999px;animation:soSlide 1.2s ease-in-out infinite}@keyframes soSlide{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}</style>
 </head>
 <body>
   <div id="so-loader" role="status" aria-live="polite">
-    <div class="card">
-      <picture>
-        <source srcset="../assets/logo.webp" type="image/webp">
-        <img src="../assets/logo.png" alt="School Office SL Logo" width="104" height="104" fetchpriority="high">
-      </picture>
-      <h1>School Office SL</h1>
-      <p>Loading your school workspace…</p>
-      <div class="bar"><span></span></div>
-      <a class="home" href="../">&larr; Back to School Office SL Home</a>
-    </div>
+    <img src="icons/Icon-192.png" alt="School Office SL Logo" width="104" height="104">
+    <h1>School Office SL</h1>
+    <p>Loading your school workspace…</p>
+    <div class="bar"><span></span></div>
   </div>
-
   <script>
     (function(){
-      if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){});});}
       var hidden=false;
       function hideLoader(){
         if(hidden)return;hidden=true;
